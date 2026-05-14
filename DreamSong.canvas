@@ -1,4 +1,11 @@
 {
-  "nodes": [],
-  "edges": []
+	"nodes":[
+		{"id":"191b9602271b9d7d","x":-300,"y":-520,"width":400,"height":225,"type":"file","file":"Square2/Square2.png"},
+		{"id":"e43903be9b01cc35","x":-300,"y":-180,"width":400,"height":225,"type":"file","file":"Circle2/Circle2.png"},
+		{"id":"1674b5ed139befcf","x":-300,"y":160,"width":400,"height":225,"type":"file","file":"Cylinder2/Cylinder2.png"}
+	],
+	"edges":[
+		{"id":"39d05433a0a79407","fromNode":"191b9602271b9d7d","fromSide":"bottom","toNode":"e43903be9b01cc35","toSide":"top"},
+		{"id":"7a5daa3c42a54ac7","fromNode":"e43903be9b01cc35","fromSide":"bottom","toNode":"1674b5ed139befcf","toSide":"top"}
+	]
 }
